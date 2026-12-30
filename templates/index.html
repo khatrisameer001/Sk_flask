@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="/addData">
+        Name = <input type="text" name="name" id="">
+        <br><br>
+        Surname = <input type="text" name="surname" id="">
+        <br><br>
+        Contact=<input type="text" name="contact" id="">
+        <br><br>    
+        <button type="submit">Submit</button>
+    </form>
+
+    <!-- {% for i in setData %}
+
+    <h1>{{ i.name }}</h1>
+    <h1>{{ i.surname }}</h1>
+
+    {% endfor %} -->
+
+    <table border="1">
+        <tr>
+            <td>No.</td>
+            <td>name</td>
+            <td>surname</td>
+            <td>contact</td>
+        </tr>
+        {% for i in setData %}
+        <tr>
+            <td>{{ loop.index }}</td>
+            <td>{{ i.name }}</td>
+            <td>{{ i.surname }}</td>
+            <td>{{ i.contact}}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+
+</body>
+
+</html>
